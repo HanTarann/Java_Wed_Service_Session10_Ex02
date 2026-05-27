@@ -1,0 +1,17 @@
+2026-05-26 08:21:20.869 [restartedMain] WARN  org.hibernate.orm.deprecation - HHH90000025: MySQLDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-05-26 08:21:23.196 [restartedMain] WARN  o.s.boot.jpa.autoconfigure.JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-05-26 08:22:59.685 [http-nio-8080-exec-2] WARN  ra.edu.service.impl.AccountServiceImpl - SYSTEM - Create Account - Không tìm thấy user
+2026-05-26 08:22:59.685 [http-nio-8080-exec-2] WARN  ra.edu.exception.GlobalExceptionHandler - SYSTEM - BUSINESS ERROR - User không tồn tại
+2026-05-26 08:22:59.733 [http-nio-8080-exec-2] WARN  o.s.w.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: User không tồn tại]
+2026-05-26 08:27:14.284 [http-nio-8080-exec-7] WARN  ra.edu.service.impl.PaymentServiceImpl - SYSTEM - Payment - Order đã thanh toán
+2026-05-26 08:27:14.303 [http-nio-8080-exec-7] WARN  ra.edu.exception.GlobalExceptionHandler - SYSTEM - BUSINESS ERROR - Order đã thanh toán
+2026-05-26 08:27:14.309 [http-nio-8080-exec-7] WARN  o.s.w.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: Order đã thanh toán]
+2026-05-26 08:27:31.813 [http-nio-8080-exec-9] WARN  ra.edu.service.impl.PaymentServiceImpl - SYSTEM - Payment - Order không thuộc user
+2026-05-26 08:27:31.822 [http-nio-8080-exec-9] WARN  ra.edu.exception.GlobalExceptionHandler - SYSTEM - BUSINESS ERROR - Order không thuộc user
+2026-05-26 08:27:31.825 [http-nio-8080-exec-9] WARN  o.s.w.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: Order không thuộc user]
+2026-05-26 08:27:38.976 [http-nio-8080-exec-1] WARN  ra.edu.service.impl.PaymentServiceImpl - SYSTEM - Payment - Order đã thanh toán
+2026-05-26 08:27:38.984 [http-nio-8080-exec-1] WARN  ra.edu.exception.GlobalExceptionHandler - SYSTEM - BUSINESS ERROR - Order đã thanh toán
+2026-05-26 08:27:38.984 [http-nio-8080-exec-1] WARN  o.s.w.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: Order đã thanh toán]
+2026-05-26 08:27:47.016 [http-nio-8080-exec-4] WARN  ra.edu.service.impl.PaymentServiceImpl - SYSTEM - Payment - Order đã thanh toán
+2026-05-26 08:27:47.022 [http-nio-8080-exec-4] WARN  ra.edu.exception.GlobalExceptionHandler - SYSTEM - BUSINESS ERROR - Order đã thanh toán
+2026-05-26 08:27:47.025 [http-nio-8080-exec-4] WARN  o.s.w.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver - Resolved [java.lang.RuntimeException: Order đã thanh toán]

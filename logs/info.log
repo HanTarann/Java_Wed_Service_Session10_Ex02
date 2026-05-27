@@ -1,0 +1,19 @@
+2026-05-26 08:21:12.736 [restartedMain] INFO  ra.edu.Session10Ex02Application - Starting Session10Ex02Application using Java 17.0.16 with PID 384 (C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex02\build\classes\java\main started by Admin in C:\Users\Admin\OneDrive\Máy tính\Java_Wed_Service\Session10\Session10_Ex02)
+2026-05-26 08:21:12.736 [restartedMain] INFO  ra.edu.Session10Ex02Application - No active profile set, falling back to 1 default profile: "default"
+2026-05-26 08:21:20.161 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-05-26 08:21:20.711 [restartedMain] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@52d57238
+2026-05-26 08:21:20.718 [restartedMain] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-05-26 08:21:23.604 [restartedMain] INFO  ra.edu.Session10Ex02Application - Started Session10Ex02Application in 11.897 seconds (process running for 13.124)
+2026-05-26 08:22:59.577 [http-nio-8080-exec-2] INFO  ra.edu.controller.AccountController - SYSTEM - POST /api/accounts - Tạo account
+2026-05-26 08:25:52.298 [http-nio-8080-exec-5] INFO  ra.edu.controller.AccountController - SYSTEM - POST /api/accounts - Tạo account
+2026-05-26 08:25:52.330 [http-nio-8080-exec-5] INFO  ra.edu.service.impl.AccountServiceImpl - SYSTEM - Create Account - Tạo tài khoản thành công
+2026-05-26 08:26:40.270 [http-nio-8080-exec-3] INFO  ra.edu.controller.OrderController - SYSTEM - POST /api/orders - Tạo order
+2026-05-26 08:26:40.289 [http-nio-8080-exec-3] INFO  ra.edu.service.impl.OrderServiceImpl - SYSTEM - Create Order - Tạo order thành công
+2026-05-26 08:26:59.894 [http-nio-8080-exec-6] INFO  ra.edu.controller.PaymentController - SYSTEM - POST /api/payment/pay - Bắt đầu thanh toán
+2026-05-26 08:27:01.192 [http-nio-8080-exec-6] INFO  ra.edu.service.impl.PaymentServiceImpl - SYSTEM - Payment - Thanh toán thành công
+2026-05-26 08:27:14.276 [http-nio-8080-exec-7] INFO  ra.edu.controller.PaymentController - SYSTEM - POST /api/payment/pay - Bắt đầu thanh toán
+2026-05-26 08:27:31.803 [http-nio-8080-exec-9] INFO  ra.edu.controller.PaymentController - SYSTEM - POST /api/payment/pay - Bắt đầu thanh toán
+2026-05-26 08:27:38.975 [http-nio-8080-exec-1] INFO  ra.edu.controller.PaymentController - SYSTEM - POST /api/payment/pay - Bắt đầu thanh toán
+2026-05-26 08:27:47.008 [http-nio-8080-exec-4] INFO  ra.edu.controller.PaymentController - SYSTEM - POST /api/payment/pay - Bắt đầu thanh toán
+2026-05-26 08:28:07.653 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-05-26 08:28:07.676 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
